@@ -1,9 +1,20 @@
 ## Set JAVA_HOME
+
+### Ubuntu/Debian
 ```sh
     nano ~/.bashrc
 ```
 
-At the end of the bashrc file add in
+### Mac OSX
+
+```sh
+    cd
+    touch .bash_profile
+    nano  .bash_profile
+```
+
+### Unix
+At the end of the bashrc/bash_profile file add
 ```sh
     export JAVA_HOME=/usr
     export PATH=$JAVA_HOME/bin:$PATH
