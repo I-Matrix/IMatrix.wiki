@@ -1,1 +1,1 @@
-Footer
+Sincerely, Amanuel
